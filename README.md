@@ -124,12 +124,9 @@
 ### 📊 GitHub Analytics & Activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=faisalkhan10240&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=faisalkhan10240&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=faisalkhan10240&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00E5FF&line=00B4D8&point=FFFFFF" alt="Contribution Graph" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=faisalkhan10240&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=00E5FF" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=faisalkhan10240&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" alt="GitHub Streak" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faisalkhan10240&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF" alt="Top Languages" />
 </p>
 
 ---
